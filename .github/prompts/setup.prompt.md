@@ -14,4 +14,4 @@ Get your development workspace ready locally.
 ## Setup Checklist
 - [ ] .NET 10 SDK verified
 - [ ] Dev server running
-- [ ] Browser preview opene
+- [ ] Browser preview opened
