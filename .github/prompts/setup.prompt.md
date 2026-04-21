@@ -4,11 +4,14 @@ description: Get my development workspace ready
 tools: ['vscode/openSimpleBrowser', 'execute/runTask', 'execute/runInTerminal', 'read', 'search', 'todo']
 ---
 
-Your goal is to successfully build and run the workspace as local development environment.
+Get your development workspace ready locally.
 
-## Checklist
-- [ ] Required dependencies (.NET 10 SDK) installed and verified
-- [ ] Build task functional
-- [ ] Dev server running (dotnet run)
-- [ ] Site open in browser preview
-- [ ] Short engaging welcome tour for the workspace
+## Mandatory Developer Checklist
+- [ ] Lint passes (`dotnet format`)
+- [ ] Build succeeds (`dotnet build`)
+- [ ] Tests pass
+
+## Setup Checklist
+- [ ] .NET 10 SDK verified
+- [ ] Dev server running
+- [ ] Browser preview opened
